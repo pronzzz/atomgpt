@@ -1,0 +1,31 @@
+Random seed set to 1337
+Welcome to the AtomGPT Evolutionary Name Forge!
+Initializing the fires of creation...
+Vocabulary size: 54
+
+Beginning evolution...
+
+--- Generation 1/2 ---
+  Avg Loss: 3.7587
+
+--- Generation 0 Evolution ---
+Best Fitness: 2.2933 (Model 2) | Worst: 3.4075 (Model 3)
+Sparsifying: 716/1024 params are zero (69.9% sparsity).
+Mutated: Converted MLP projection to SparseLinear.
+Born: Model cloned from survivor 2 and mutated.
+Mutated: Added layer. Total layers: 2
+Born: Model cloned from survivor 0 and mutated.
+  Forging names...
+  Outputs: Allaaxi, Tkannq, ZBaawaY, XlnralD, Kraaak, VGTnfRT, EKnars, SralaeS
+
+--- Generation 2/2 ---
+  Avg Loss: 2.2753
+  Forging names...
+  Outputs: ANaiel, ToaerT, Zmaraae, XXBale, KJaeJiV, VnrIar, ENseZn, SDaal
+
+Evolution complete.
+Final Architecture of Champion:
+  Layers: 1
+  Heads: 4
+  Emb Dim: 16
+Results saved to generated_names.txt
